@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-openai
+langchain-pinecone
+pinecone-client
+python-dotenv
+pydantic

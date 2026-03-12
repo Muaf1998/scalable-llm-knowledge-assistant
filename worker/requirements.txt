@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-pinecone
+langchain-huggingface
+sentence-transformers
+pinecone-client
+python-dotenv
+unstructured
+pdf2image
+pdfminer.six
